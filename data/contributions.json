@@ -1,9 +1,9 @@
 {
  "user": "grafikcemm",
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "total": 13,
  "active_days": 5,
- "current_streak": 2,
+ "current_streak": 0,
  "longest_streak": 2,
  "best_day": {
   "date": "2026-10-17",
@@ -1852,6 +1852,11 @@
   },
   {
    "date": "2026-12-17",
+   "level": 0,
+   "count": 0
+  },
+  {
+   "date": "2026-12-18",
    "level": 0,
    "count": 0
   }
